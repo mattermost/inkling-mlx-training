@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inkling-mlx-training"
+version = "0.1.0"
+description = "Differentiable Metal FlashAttention-2, fused MoE and non-GEMM kernels, tiled softcap cross-entropy, and in-memory staged checkpointing for Inkling-2-Mini LoRA training on Apple Silicon (MLX)."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Mattermost, Inc." },
+]
+requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "mlx>=0.32.4",
+    "mlx-lm",
+]
+
+[project.urls]
+Homepage = "https://github.com/mattermost/inkling-mlx-training"
+Repository = "https://github.com/mattermost/inkling-mlx-training"
+Issues = "https://github.com/mattermost/inkling-mlx-training/issues"
+
+[tool.setuptools.packages.find]
+include = ["inkling_mlx_training*"]
